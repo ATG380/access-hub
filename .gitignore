@@ -1,0 +1,41 @@
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+
+# Файлы пользовательских настроек Visual Studio
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.env
+
+# Файлы кэша IntelliSense и базы данных
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+
+# Лог-файлы
+*.log
+
+# NuGet пакеты и директории (при использовании восстановления через NuGet, можно не сохранять)
+*.nupkg
+.nuget/
+packages/
+
+# Файлы ReSharper
+*_ReSharper*/
+*.DotSettings.user
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Дополнительные временные файлы
+*.cache

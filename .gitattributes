@@ -1,0 +1,19 @@
+# Автоматическая нормализация окончаний строк
+* text=auto
+
+# Настройки диффа для исходного кода и разметки
+*.cs      text diff=csharp
+*.xaml    text diff=xml
+*.config  text
+*.xml     text diff=xml
+
+# Бинарные файлы (картинки, сборки, отладочные файлы)
+*.dll     binary
+*.exe     binary
+*.pdb     binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.bmp     binary
+*.ico     binary

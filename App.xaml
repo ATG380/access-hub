@@ -1,0 +1,14 @@
+﻿<Application x:Class="AccssesHab.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!--StartupUri="/Views/MainWindow.xaml"-->
+    
+    <Application.Resources><!--подключение стилей-->
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/AccssesHab;component/~Other/styles/button.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/AccssesHab;component/~Other/styles/Page.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
